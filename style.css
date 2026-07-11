@@ -183,20 +183,21 @@ button:hover{
 
 .photo{
     width:90%;
-    max-width:320px;
+    max-width:350px;
     margin:auto;
-    padding:8px;
+    padding:12px 12px 40px 12px;
     background:white;
-    border-radius:25px;
-    box-shadow:0 10px 30px rgba(0,0,0,.4);
+    border-radius:8px;
+    box-shadow:0 15px 35px rgba(0,0,0,.4);
+    transform:rotate(-2deg);
 }
 
 .photo img{
     width:100%;
     height:auto;
-    border-radius:18px;
     display:block;
 }
+<p class="photo-caption">My favorite memory ❤️</p>
 
 /* ==========================
    Ending
