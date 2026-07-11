@@ -182,12 +182,20 @@ button:hover{
 }
 
 .photo{
-    width:1080px;
-    height:1090px;
-    border-radius:20px;
-    overflow:hidden;
-    border:3px solid rgba(255,255,255,.25);
-    transition:.4s;
+    width:90%;
+    max-width:320px;
+    margin:auto;
+    padding:8px;
+    background:white;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+.photo img{
+    width:100%;
+    height:auto;
+    border-radius:18px;
+    display:block;
 }
 
 /* ==========================
